@@ -86,7 +86,7 @@ export const DAILY_WORDS = [
   { word: "CRAFT", hint: "Skill in making things by hand—or a boat/aircraft." },
   { word: "HONOR", hint: "High respect; adherence to what is right." },
   { word: "BRAVE", hint: "Ready to face and endure danger or pain; courageous." },
-  { word: "CALM", hint: "Not showing or feeling nervousness, anger, or agitation." },
+  { word: "QUIET", hint: "Making little or no noise; calm and peaceful." },
   { word: "CLEAR", hint: "Easy to perceive, understand, or see through." },
   { word: "SOLID", hint: "Firm and stable in shape; not liquid or gas." },
   { word: "SHARP", hint: "Having an edge or point that can cut—or quick-witted." },

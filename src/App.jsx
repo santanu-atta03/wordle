@@ -524,9 +524,9 @@ function DailyWordleApp() {
         {showCompletion ? (
           <section className="nk-finish" aria-live="polite">
             <p className="nk-finish-kicker">DAILY PUZZLE COMPLETE</p>
-            <h1 className="nk-finish-title">
+            <p className="nk-finish-title">
               {gameState === "won" ? praise : "Nice try!"}
-            </h1>
+            </p>
             <p className="nk-finish-copy">
               Thanks for playing today. Come back tomorrow for a fresh word.
             </p>
